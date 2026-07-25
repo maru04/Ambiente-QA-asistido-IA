@@ -1,0 +1,21 @@
+Funcionalidad: inicio de sesión de la versión 1.
+
+La pantalla contiene los campos Usuario y Contraseña y un botón Ingresar.
+
+Reglas funcionales:
+
+1. El usuario válido es admin.
+2. La contraseña válida es Secreto123.
+3. Cuando las credenciales son correctas debe mostrarse:
+   Bienvenido, Administrador
+4. Cuando las credenciales son incorrectas debe mostrarse:
+   Credenciales inválidas
+5. Cuando falta el usuario o la contraseña debe mostrarse:
+   Usuario y contraseña son obligatorios
+
+Generar exactamente estos cuatro casos:
+
+- Inicio de sesión correcto.
+- Contraseña incorrecta.
+- Usuario vacío.
+- Contraseña vacía.

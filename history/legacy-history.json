@@ -1,0 +1,82 @@
+{
+  "generatedAt": "2026-07-11T15:19:39.424Z",
+  "totalExecutions": 12,
+  "passed": 2,
+  "failed": 10,
+  "failureRate": 83.33,
+  "averageDurationMilliseconds": 498,
+  "executions": [
+    {
+      "title": "login legado con espera fija",
+      "status": "failed",
+      "duration": 495,
+      "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Bienvenido, Administrador\"\u001b[39m\nReceived: \u001b[31m\"Procesando...\"\u001b[39m"
+    },
+    {
+      "title": "login legado con espera fija",
+      "status": "failed",
+      "duration": 508,
+      "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Bienvenido, Administrador\"\u001b[39m\nReceived: \u001b[31m\"Procesando...\"\u001b[39m"
+    },
+    {
+      "title": "login legado con espera fija",
+      "status": "failed",
+      "duration": 496,
+      "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Bienvenido, Administrador\"\u001b[39m\nReceived: \u001b[31m\"Procesando...\"\u001b[39m"
+    },
+    {
+      "title": "login legado con espera fija",
+      "status": "failed",
+      "duration": 493,
+      "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Bienvenido, Administrador\"\u001b[39m\nReceived: \u001b[31m\"Procesando...\"\u001b[39m"
+    },
+    {
+      "title": "login legado con espera fija",
+      "status": "failed",
+      "duration": 521,
+      "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Bienvenido, Administrador\"\u001b[39m\nReceived: \u001b[31m\"Procesando...\"\u001b[39m"
+    },
+    {
+      "title": "login legado con espera fija",
+      "status": "failed",
+      "duration": 492,
+      "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Bienvenido, Administrador\"\u001b[39m\nReceived: \u001b[31m\"Procesando...\"\u001b[39m"
+    },
+    {
+      "title": "login legado con espera fija",
+      "status": "failed",
+      "duration": 508,
+      "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Bienvenido, Administrador\"\u001b[39m\nReceived: \u001b[31m\"Procesando...\"\u001b[39m"
+    },
+    {
+      "title": "login legado con espera fija",
+      "status": "failed",
+      "duration": 495,
+      "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Bienvenido, Administrador\"\u001b[39m\nReceived: \u001b[31m\"Procesando...\"\u001b[39m"
+    },
+    {
+      "title": "login legado con espera fija",
+      "status": "failed",
+      "duration": 510,
+      "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Bienvenido, Administrador\"\u001b[39m\nReceived: \u001b[31m\"Procesando...\"\u001b[39m"
+    },
+    {
+      "title": "login legado con espera fija",
+      "status": "failed",
+      "duration": 492,
+      "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Bienvenido, Administrador\"\u001b[39m\nReceived: \u001b[31m\"Procesando...\"\u001b[39m"
+    },
+    {
+      "title": "login legado con espera fija",
+      "status": "passed",
+      "duration": 486,
+      "error": null
+    },
+    {
+      "title": "login legado con espera fija",
+      "status": "passed",
+      "duration": 483,
+      "error": null
+    }
+  ]
+}

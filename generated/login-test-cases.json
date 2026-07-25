@@ -1,0 +1,33 @@
+{
+  "feature": "Inicio de sesión de la versión 1",
+  "testCases": [
+    {
+      "id": "TC_01_Inicio_de_sesion_correcto",
+      "title": "Inicio de sesión correcto",
+      "username": "admin",
+      "password": "Secreto123",
+      "expectedMessage": "Bienvenido, Administrador"
+    },
+    {
+      "id": "TC_02_Contraseña_incorrecta",
+      "title": "Contraseña incorrecta",
+      "username": "",
+      "password": "Secreto123",
+      "expectedMessage": "Credenciales inválidas"
+    },
+    {
+      "id": "TC_03_Usuario_vacio",
+      "title": "Usuario vacío",
+      "username": "",
+      "password": "",
+      "expectedMessage": "Usuario y contraseña son obligatorios"
+    },
+    {
+      "id": "TC_04_Contraseña_vacia",
+      "title": "Contraseña vacía",
+      "username": "",
+      "password": "",
+      "expectedMessage": "Usuario y contraseña son obligatorios"
+    }
+  ]
+}

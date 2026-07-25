@@ -1,0 +1,887 @@
+{
+  "config": {
+    "argv": [
+      "/usr/local/bin/node",
+      "/workspaces/qa-ai-lab/node_modules/.bin/playwright",
+      "test",
+      "tests/legacy/login-legacy.spec.js",
+      "--repeat-each=12",
+      "--workers=1",
+      "--reporter=json"
+    ],
+    "configFile": "/workspaces/qa-ai-lab/playwright.config.js",
+    "rootDir": "/workspaces/qa-ai-lab",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/workspaces/qa-ai-lab/test-results",
+        "repeatEach": 12,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/workspaces/qa-ai-lab",
+        "testIgnore": [],
+        "testMatch": [
+          "tests/**/*.spec.js",
+          "generated/**/*.spec.js"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.61.1",
+    "workers": 1,
+    "webServer": {
+      "command": "node app/server.js",
+      "url": "http://127.0.0.1:3000/health",
+      "reuseExistingServer": false,
+      "timeout": 30000,
+      "stdout": "ignore",
+      "stderr": "pipe",
+      "env": {
+        "USER": "node",
+        "npm_config_user_agent": "npm/10.9.8 node/v22.23.1 linux arm64 workspaces/false",
+        "GIT_EDITOR": "code --wait",
+        "NODE_VERSION": "22.23.1",
+        "HOSTNAME": "9708f8a5526b",
+        "YARN_VERSION": "1.22.22",
+        "GIT_ASKPASS": "/vscode/vscode-server/bin/linux-arm64/4fe60c8b1cdac1c4c174f2fb180d0d758272d713/extensions/git/dist/askpass.sh",
+        "npm_node_execpath": "/usr/local/bin/node",
+        "SHLVL": "2",
+        "BROWSER": "/vscode/vscode-server/bin/linux-arm64/4fe60c8b1cdac1c4c174f2fb180d0d758272d713/bin/helpers/browser.sh",
+        "npm_config_noproxy": "",
+        "HOME": "/home/node",
+        "TERM_PROGRAM_VERSION": "1.127.0",
+        "VSCODE_IPC_HOOK_CLI": "/tmp/vscode-ipc-76133573-28d3-4848-85e7-1161ad6de871.sock",
+        "npm_package_json": "/workspaces/qa-ai-lab/package.json",
+        "NVM_SYMLINK_CURRENT": "true",
+        "VSCODE_GIT_ASKPASS_MAIN": "/vscode/vscode-server/bin/linux-arm64/4fe60c8b1cdac1c4c174f2fb180d0d758272d713/extensions/git/dist/askpass-main.js",
+        "VSCODE_GIT_ASKPASS_NODE": "/vscode/vscode-server/bin/linux-arm64/4fe60c8b1cdac1c4c174f2fb180d0d758272d713/node",
+        "npm_config_userconfig": "/home/node/.npmrc",
+        "npm_config_local_prefix": "/workspaces/qa-ai-lab",
+        "VSCODE_PYTHON_AUTOACTIVATE_GUARD": "1",
+        "COLORTERM": "truecolor",
+        "REMOTE_CONTAINERS": "true",
+        "COLOR": "0",
+        "NVM_DIR": "/usr/local/share/nvm",
+        "REMOTE_CONTAINERS_IPC": "/tmp/vscode-remote-containers-ipc-10916655-b862-4535-a8ac-20c5f935be7f.sock",
+        "_": "/usr/local/bin/npm",
+        "npm_config_prefix": "/usr/local/share/npm-global",
+        "npm_config_npm_version": "10.9.8",
+        "PROMPT_DIRTRIM": "4",
+        "TERM": "xterm-256color",
+        "npm_config_cache": "/home/node/.npm",
+        "npm_config_node_gyp": "/usr/local/lib/node_modules/npm/node_modules/node-gyp/bin/node-gyp.js",
+        "PATH": "/workspaces/qa-ai-lab/node_modules/.bin:/workspaces/qa-ai-lab/node_modules/.bin:/workspaces/node_modules/.bin:/node_modules/.bin:/usr/local/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin:/workspaces/qa-ai-lab/node_modules/.bin:/workspaces/node_modules/.bin:/node_modules/.bin:/usr/local/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin:/vscode/vscode-server/bin/linux-arm64/4fe60c8b1cdac1c4c174f2fb180d0d758272d713/bin/remote-cli:/usr/local/share/nvm/current/bin:/usr/local/share/npm-global/bin:/usr/local/share/nvm/current/bin:/usr/local/share/npm-global/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/node/.local/bin",
+        "NODE": "/usr/local/bin/node",
+        "npm_package_name": "qa-ai-lab",
+        "REMOTE_CONTAINERS_SOCKETS": "[\"/tmp/vscode-ssh-auth-10916655-b862-4535-a8ac-20c5f935be7f.sock\"]",
+        "LANG": "en_US.UTF-8",
+        "LS_COLORS": "rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.7z=01;31:*.ace=01;31:*.alz=01;31:*.apk=01;31:*.arc=01;31:*.arj=01;31:*.bz=01;31:*.bz2=01;31:*.cab=01;31:*.cpio=01;31:*.crate=01;31:*.deb=01;31:*.drpm=01;31:*.dwm=01;31:*.dz=01;31:*.ear=01;31:*.egg=01;31:*.esd=01;31:*.gz=01;31:*.jar=01;31:*.lha=01;31:*.lrz=01;31:*.lz=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.lzo=01;31:*.pyz=01;31:*.rar=01;31:*.rpm=01;31:*.rz=01;31:*.sar=01;31:*.swm=01;31:*.t7z=01;31:*.tar=01;31:*.taz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tgz=01;31:*.tlz=01;31:*.txz=01;31:*.tz=01;31:*.tzo=01;31:*.tzst=01;31:*.udeb=01;31:*.war=01;31:*.whl=01;31:*.wim=01;31:*.xz=01;31:*.z=01;31:*.zip=01;31:*.zoo=01;31:*.zst=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.jxl=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:",
+        "VSCODE_GIT_IPC_HANDLE": "/tmp/vscode-git-5e857bcf1c.sock",
+        "TERM_PROGRAM": "vscode",
+        "npm_lifecycle_script": "playwright",
+        "SSH_AUTH_SOCK": "/tmp/vscode-ssh-auth-10916655-b862-4535-a8ac-20c5f935be7f.sock",
+        "SHELL": "/bin/bash",
+        "npm_package_version": "1.0.0",
+        "npm_lifecycle_event": "npx",
+        "VSCODE_GIT_ASKPASS_EXTRA_ARGS": "",
+        "npm_config_globalconfig": "/usr/local/share/npm-global/etc/npmrc",
+        "npm_config_init_module": "/home/node/.npm-init.js",
+        "PWD": "/workspaces/qa-ai-lab",
+        "npm_execpath": "/usr/local/lib/node_modules/npm/bin/npm-cli.js",
+        "NVM_CD_FLAGS": "",
+        "npm_config_global_prefix": "/usr/local/share/npm-global",
+        "npm_command": "exec",
+        "INIT_CWD": "/workspaces/qa-ai-lab",
+        "EDITOR": "vi",
+        "APP_VERSION": "v1",
+        "PORT": "3000"
+      }
+    }
+  },
+  "suites": [
+    {
+      "title": "tests/legacy/login-legacy.spec.js",
+      "file": "tests/legacy/login-legacy.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "login legado con espera fija",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 495,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Bienvenido, Administrador\"\u001b[39m\nReceived: \u001b[31m\"Procesando...\"\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Bienvenido, Administrador\"\u001b[39m\nReceived: \u001b[31m\"Procesando...\"\u001b[39m\n    at /workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js:22:20",
+                    "location": {
+                      "file": "/workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js",
+                      "column": 20,
+                      "line": 22
+                    },
+                    "snippet": "  20 |\n  21 |     // Aserción inmediata sin espera automática.\n> 22 |     expect(result).toBe('Bienvenido, Administrador');\n     |                    ^\n  23 |   }\n  24 | );"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js",
+                        "column": 20,
+                        "line": 22
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Bienvenido, Administrador\"\u001b[39m\nReceived: \u001b[31m\"Procesando...\"\u001b[39m\n\n  20 |\n  21 |     // Aserción inmediata sin espera automática.\n> 22 |     expect(result).toBe('Bienvenido, Administrador');\n     |                    ^\n  23 |   }\n  24 | );\n    at /workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js:22:20"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-07-11T15:19:30.343Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/workspaces/qa-ai-lab/test-results/tests-legacy-login-legacy-login-legado-con-espera-fija/test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspaces/qa-ai-lab/test-results/tests-legacy-login-legacy-login-legado-con-espera-fija/video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/workspaces/qa-ai-lab/test-results/tests-legacy-login-legacy-login-legado-con-espera-fija/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/workspaces/qa-ai-lab/test-results/tests-legacy-login-legacy-login-legado-con-espera-fija/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js",
+                    "column": 20,
+                    "line": 22
+                  }
+                }
+              ],
+              "status": "unexpected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 508,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Bienvenido, Administrador\"\u001b[39m\nReceived: \u001b[31m\"Procesando...\"\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Bienvenido, Administrador\"\u001b[39m\nReceived: \u001b[31m\"Procesando...\"\u001b[39m\n    at /workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js:22:20",
+                    "location": {
+                      "file": "/workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js",
+                      "column": 20,
+                      "line": 22
+                    },
+                    "snippet": "  20 |\n  21 |     // Aserción inmediata sin espera automática.\n> 22 |     expect(result).toBe('Bienvenido, Administrador');\n     |                    ^\n  23 |   }\n  24 | );"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js",
+                        "column": 20,
+                        "line": 22
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Bienvenido, Administrador\"\u001b[39m\nReceived: \u001b[31m\"Procesando...\"\u001b[39m\n\n  20 |\n  21 |     // Aserción inmediata sin espera automática.\n> 22 |     expect(result).toBe('Bienvenido, Administrador');\n     |                    ^\n  23 |   }\n  24 | );\n    at /workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js:22:20"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-07-11T15:19:31.095Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/workspaces/qa-ai-lab/test-results/tests-legacy-login-legacy-login-legado-con-espera-fija-repeat1/test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspaces/qa-ai-lab/test-results/tests-legacy-login-legacy-login-legado-con-espera-fija-repeat1/video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/workspaces/qa-ai-lab/test-results/tests-legacy-login-legacy-login-legado-con-espera-fija-repeat1/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/workspaces/qa-ai-lab/test-results/tests-legacy-login-legacy-login-legado-con-espera-fija-repeat1/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js",
+                    "column": 20,
+                    "line": 22
+                  }
+                }
+              ],
+              "status": "unexpected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 496,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Bienvenido, Administrador\"\u001b[39m\nReceived: \u001b[31m\"Procesando...\"\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Bienvenido, Administrador\"\u001b[39m\nReceived: \u001b[31m\"Procesando...\"\u001b[39m\n    at /workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js:22:20",
+                    "location": {
+                      "file": "/workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js",
+                      "column": 20,
+                      "line": 22
+                    },
+                    "snippet": "  20 |\n  21 |     // Aserción inmediata sin espera automática.\n> 22 |     expect(result).toBe('Bienvenido, Administrador');\n     |                    ^\n  23 |   }\n  24 | );"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js",
+                        "column": 20,
+                        "line": 22
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Bienvenido, Administrador\"\u001b[39m\nReceived: \u001b[31m\"Procesando...\"\u001b[39m\n\n  20 |\n  21 |     // Aserción inmediata sin espera automática.\n> 22 |     expect(result).toBe('Bienvenido, Administrador');\n     |                    ^\n  23 |   }\n  24 | );\n    at /workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js:22:20"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-07-11T15:19:31.872Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/workspaces/qa-ai-lab/test-results/tests-legacy-login-legacy-login-legado-con-espera-fija-repeat2/test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspaces/qa-ai-lab/test-results/tests-legacy-login-legacy-login-legado-con-espera-fija-repeat2/video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/workspaces/qa-ai-lab/test-results/tests-legacy-login-legacy-login-legado-con-espera-fija-repeat2/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/workspaces/qa-ai-lab/test-results/tests-legacy-login-legacy-login-legado-con-espera-fija-repeat2/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js",
+                    "column": 20,
+                    "line": 22
+                  }
+                }
+              ],
+              "status": "unexpected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 493,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Bienvenido, Administrador\"\u001b[39m\nReceived: \u001b[31m\"Procesando...\"\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Bienvenido, Administrador\"\u001b[39m\nReceived: \u001b[31m\"Procesando...\"\u001b[39m\n    at /workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js:22:20",
+                    "location": {
+                      "file": "/workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js",
+                      "column": 20,
+                      "line": 22
+                    },
+                    "snippet": "  20 |\n  21 |     // Aserción inmediata sin espera automática.\n> 22 |     expect(result).toBe('Bienvenido, Administrador');\n     |                    ^\n  23 |   }\n  24 | );"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js",
+                        "column": 20,
+                        "line": 22
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Bienvenido, Administrador\"\u001b[39m\nReceived: \u001b[31m\"Procesando...\"\u001b[39m\n\n  20 |\n  21 |     // Aserción inmediata sin espera automática.\n> 22 |     expect(result).toBe('Bienvenido, Administrador');\n     |                    ^\n  23 |   }\n  24 | );\n    at /workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js:22:20"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-07-11T15:19:32.642Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/workspaces/qa-ai-lab/test-results/tests-legacy-login-legacy-login-legado-con-espera-fija-repeat3/test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspaces/qa-ai-lab/test-results/tests-legacy-login-legacy-login-legado-con-espera-fija-repeat3/video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/workspaces/qa-ai-lab/test-results/tests-legacy-login-legacy-login-legado-con-espera-fija-repeat3/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/workspaces/qa-ai-lab/test-results/tests-legacy-login-legacy-login-legado-con-espera-fija-repeat3/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js",
+                    "column": 20,
+                    "line": 22
+                  }
+                }
+              ],
+              "status": "unexpected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 521,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Bienvenido, Administrador\"\u001b[39m\nReceived: \u001b[31m\"Procesando...\"\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Bienvenido, Administrador\"\u001b[39m\nReceived: \u001b[31m\"Procesando...\"\u001b[39m\n    at /workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js:22:20",
+                    "location": {
+                      "file": "/workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js",
+                      "column": 20,
+                      "line": 22
+                    },
+                    "snippet": "  20 |\n  21 |     // Aserción inmediata sin espera automática.\n> 22 |     expect(result).toBe('Bienvenido, Administrador');\n     |                    ^\n  23 |   }\n  24 | );"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js",
+                        "column": 20,
+                        "line": 22
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Bienvenido, Administrador\"\u001b[39m\nReceived: \u001b[31m\"Procesando...\"\u001b[39m\n\n  20 |\n  21 |     // Aserción inmediata sin espera automática.\n> 22 |     expect(result).toBe('Bienvenido, Administrador');\n     |                    ^\n  23 |   }\n  24 | );\n    at /workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js:22:20"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-07-11T15:19:33.413Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/workspaces/qa-ai-lab/test-results/tests-legacy-login-legacy-login-legado-con-espera-fija-repeat4/test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspaces/qa-ai-lab/test-results/tests-legacy-login-legacy-login-legado-con-espera-fija-repeat4/video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/workspaces/qa-ai-lab/test-results/tests-legacy-login-legacy-login-legado-con-espera-fija-repeat4/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/workspaces/qa-ai-lab/test-results/tests-legacy-login-legacy-login-legado-con-espera-fija-repeat4/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js",
+                    "column": 20,
+                    "line": 22
+                  }
+                }
+              ],
+              "status": "unexpected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 492,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Bienvenido, Administrador\"\u001b[39m\nReceived: \u001b[31m\"Procesando...\"\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Bienvenido, Administrador\"\u001b[39m\nReceived: \u001b[31m\"Procesando...\"\u001b[39m\n    at /workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js:22:20",
+                    "location": {
+                      "file": "/workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js",
+                      "column": 20,
+                      "line": 22
+                    },
+                    "snippet": "  20 |\n  21 |     // Aserción inmediata sin espera automática.\n> 22 |     expect(result).toBe('Bienvenido, Administrador');\n     |                    ^\n  23 |   }\n  24 | );"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js",
+                        "column": 20,
+                        "line": 22
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Bienvenido, Administrador\"\u001b[39m\nReceived: \u001b[31m\"Procesando...\"\u001b[39m\n\n  20 |\n  21 |     // Aserción inmediata sin espera automática.\n> 22 |     expect(result).toBe('Bienvenido, Administrador');\n     |                    ^\n  23 |   }\n  24 | );\n    at /workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js:22:20"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-07-11T15:19:34.211Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/workspaces/qa-ai-lab/test-results/tests-legacy-login-legacy-login-legado-con-espera-fija-repeat5/test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspaces/qa-ai-lab/test-results/tests-legacy-login-legacy-login-legado-con-espera-fija-repeat5/video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/workspaces/qa-ai-lab/test-results/tests-legacy-login-legacy-login-legado-con-espera-fija-repeat5/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/workspaces/qa-ai-lab/test-results/tests-legacy-login-legacy-login-legado-con-espera-fija-repeat5/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js",
+                    "column": 20,
+                    "line": 22
+                  }
+                }
+              ],
+              "status": "unexpected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 508,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Bienvenido, Administrador\"\u001b[39m\nReceived: \u001b[31m\"Procesando...\"\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Bienvenido, Administrador\"\u001b[39m\nReceived: \u001b[31m\"Procesando...\"\u001b[39m\n    at /workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js:22:20",
+                    "location": {
+                      "file": "/workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js",
+                      "column": 20,
+                      "line": 22
+                    },
+                    "snippet": "  20 |\n  21 |     // Aserción inmediata sin espera automática.\n> 22 |     expect(result).toBe('Bienvenido, Administrador');\n     |                    ^\n  23 |   }\n  24 | );"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js",
+                        "column": 20,
+                        "line": 22
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Bienvenido, Administrador\"\u001b[39m\nReceived: \u001b[31m\"Procesando...\"\u001b[39m\n\n  20 |\n  21 |     // Aserción inmediata sin espera automática.\n> 22 |     expect(result).toBe('Bienvenido, Administrador');\n     |                    ^\n  23 |   }\n  24 | );\n    at /workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js:22:20"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-07-11T15:19:34.976Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/workspaces/qa-ai-lab/test-results/tests-legacy-login-legacy-login-legado-con-espera-fija-repeat6/test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspaces/qa-ai-lab/test-results/tests-legacy-login-legacy-login-legado-con-espera-fija-repeat6/video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/workspaces/qa-ai-lab/test-results/tests-legacy-login-legacy-login-legado-con-espera-fija-repeat6/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/workspaces/qa-ai-lab/test-results/tests-legacy-login-legacy-login-legado-con-espera-fija-repeat6/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js",
+                    "column": 20,
+                    "line": 22
+                  }
+                }
+              ],
+              "status": "unexpected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 495,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Bienvenido, Administrador\"\u001b[39m\nReceived: \u001b[31m\"Procesando...\"\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Bienvenido, Administrador\"\u001b[39m\nReceived: \u001b[31m\"Procesando...\"\u001b[39m\n    at /workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js:22:20",
+                    "location": {
+                      "file": "/workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js",
+                      "column": 20,
+                      "line": 22
+                    },
+                    "snippet": "  20 |\n  21 |     // Aserción inmediata sin espera automática.\n> 22 |     expect(result).toBe('Bienvenido, Administrador');\n     |                    ^\n  23 |   }\n  24 | );"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js",
+                        "column": 20,
+                        "line": 22
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Bienvenido, Administrador\"\u001b[39m\nReceived: \u001b[31m\"Procesando...\"\u001b[39m\n\n  20 |\n  21 |     // Aserción inmediata sin espera automática.\n> 22 |     expect(result).toBe('Bienvenido, Administrador');\n     |                    ^\n  23 |   }\n  24 | );\n    at /workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js:22:20"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-07-11T15:19:35.762Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/workspaces/qa-ai-lab/test-results/tests-legacy-login-legacy-login-legado-con-espera-fija-repeat7/test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspaces/qa-ai-lab/test-results/tests-legacy-login-legacy-login-legado-con-espera-fija-repeat7/video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/workspaces/qa-ai-lab/test-results/tests-legacy-login-legacy-login-legado-con-espera-fija-repeat7/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/workspaces/qa-ai-lab/test-results/tests-legacy-login-legacy-login-legado-con-espera-fija-repeat7/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js",
+                    "column": 20,
+                    "line": 22
+                  }
+                }
+              ],
+              "status": "unexpected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 510,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Bienvenido, Administrador\"\u001b[39m\nReceived: \u001b[31m\"Procesando...\"\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Bienvenido, Administrador\"\u001b[39m\nReceived: \u001b[31m\"Procesando...\"\u001b[39m\n    at /workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js:22:20",
+                    "location": {
+                      "file": "/workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js",
+                      "column": 20,
+                      "line": 22
+                    },
+                    "snippet": "  20 |\n  21 |     // Aserción inmediata sin espera automática.\n> 22 |     expect(result).toBe('Bienvenido, Administrador');\n     |                    ^\n  23 |   }\n  24 | );"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js",
+                        "column": 20,
+                        "line": 22
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Bienvenido, Administrador\"\u001b[39m\nReceived: \u001b[31m\"Procesando...\"\u001b[39m\n\n  20 |\n  21 |     // Aserción inmediata sin espera automática.\n> 22 |     expect(result).toBe('Bienvenido, Administrador');\n     |                    ^\n  23 |   }\n  24 | );\n    at /workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js:22:20"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-07-11T15:19:36.530Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/workspaces/qa-ai-lab/test-results/tests-legacy-login-legacy-login-legado-con-espera-fija-repeat8/test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspaces/qa-ai-lab/test-results/tests-legacy-login-legacy-login-legado-con-espera-fija-repeat8/video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/workspaces/qa-ai-lab/test-results/tests-legacy-login-legacy-login-legado-con-espera-fija-repeat8/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/workspaces/qa-ai-lab/test-results/tests-legacy-login-legacy-login-legado-con-espera-fija-repeat8/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js",
+                    "column": 20,
+                    "line": 22
+                  }
+                }
+              ],
+              "status": "unexpected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 492,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Bienvenido, Administrador\"\u001b[39m\nReceived: \u001b[31m\"Procesando...\"\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Bienvenido, Administrador\"\u001b[39m\nReceived: \u001b[31m\"Procesando...\"\u001b[39m\n    at /workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js:22:20",
+                    "location": {
+                      "file": "/workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js",
+                      "column": 20,
+                      "line": 22
+                    },
+                    "snippet": "  20 |\n  21 |     // Aserción inmediata sin espera automática.\n> 22 |     expect(result).toBe('Bienvenido, Administrador');\n     |                    ^\n  23 |   }\n  24 | );"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js",
+                        "column": 20,
+                        "line": 22
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Bienvenido, Administrador\"\u001b[39m\nReceived: \u001b[31m\"Procesando...\"\u001b[39m\n\n  20 |\n  21 |     // Aserción inmediata sin espera automática.\n> 22 |     expect(result).toBe('Bienvenido, Administrador');\n     |                    ^\n  23 |   }\n  24 | );\n    at /workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js:22:20"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-07-11T15:19:37.307Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/workspaces/qa-ai-lab/test-results/tests-legacy-login-legacy-login-legado-con-espera-fija-repeat9/test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspaces/qa-ai-lab/test-results/tests-legacy-login-legacy-login-legado-con-espera-fija-repeat9/video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/workspaces/qa-ai-lab/test-results/tests-legacy-login-legacy-login-legado-con-espera-fija-repeat9/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/workspaces/qa-ai-lab/test-results/tests-legacy-login-legacy-login-legado-con-espera-fija-repeat9/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/workspaces/qa-ai-lab/tests/legacy/login-legacy.spec.js",
+                    "column": 20,
+                    "line": 22
+                  }
+                }
+              ],
+              "status": "unexpected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 10,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 486,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-07-11T15:19:38.068Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 11,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 483,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-07-11T15:19:38.852Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b3669f675c33be8c95d1-f77e128b0d0dd91ab2d0",
+          "file": "tests/legacy/login-legacy.spec.js",
+          "line": 3,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-07-11T15:19:29.998Z",
+    "duration": 9414.63,
+    "expected": 2,
+    "skipped": 0,
+    "unexpected": 10,
+    "flaky": 0
+  }
+}

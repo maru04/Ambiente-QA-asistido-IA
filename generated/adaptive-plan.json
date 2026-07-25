@@ -1,0 +1,9 @@
+{
+  "identifierFieldLabel": "Correo corporativo",
+  "secretFieldLabel": "Clave de acceso",
+  "submitButtonName": "Acceder al portal",
+  "identifierValue": "admin@demo.local",
+  "secretValue": "Secreto456",
+  "expectedMessage": "Sesión iniciada para Administrador",
+  "reasoningSummary": "La automatización debe localizar los elementos por su significado visible y accesible, no mediante IDs CSS. Después de un acceso correcto debe aparecer la sesión iniciada para Administrador."
+}

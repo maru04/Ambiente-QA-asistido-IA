@@ -1,0 +1,20 @@
+Funcionalidad vigente: acceso al portal corporativo.
+
+La versión actual ya no utiliza un nombre corto de usuario.
+
+El administrador debe autenticarse con:
+
+Correo corporativo:
+admin@demo.local
+
+Clave de acceso:
+Secreto456
+
+La interfaz puede cambiar sus IDs, nombres internos y estructura.
+
+La automatización debe localizar los elementos por su significado
+visible y accesible, no mediante IDs CSS.
+
+Después de un acceso correcto debe aparecer:
+
+Sesión iniciada para Administrador

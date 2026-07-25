@@ -1,0 +1,31 @@
+{
+  "name": "qa-ai-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node app/server.js",
+    "start:v1": "APP_VERSION=v1 node app/server.js",
+    "start:v2": "APP_VERSION=v2 node app/server.js",
+
+    "test": "playwright test",
+    "test:v1": "APP_VERSION=v1 playwright test",
+    "test:v2": "APP_VERSION=v2 playwright test",
+    "lab1:generate": "node scripts/generate-tests.js",
+
+    "lab1:test": "APP_VERSION=v1 playwright test generated/login-generated.spec.js",
+    "lab2:history": "node scripts/run-history.js",
+    "lab2:refactor": "node scripts/refactor-legacy-test.js",
+
+    "lab2:test": "APP_VERSION=v1 playwright test tests/refactored/login-refactored.spec.js",
+    "lab3:baseline": "APP_VERSION=v1 playwright test tests/ui-v1.spec.js",
+    "lab3:broken": "APP_VERSION=v2 playwright test tests/ui-v1.spec.js",
+    "lab3:adaptive": "node scripts/run-adaptive-test.js"
+  },
+  "dependencies": {
+    "express": "^5.0.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.0"
+  }
+}

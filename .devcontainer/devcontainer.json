@@ -1,0 +1,24 @@
+{
+    "name": "QA AI Lab",
+
+    "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
+
+    "features": {
+        "ghcr.io/devcontainers/features/git:1": {}
+    },
+
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "ms-playwright.playwright",
+                "dbaeumer.vscode-eslint"
+            ]
+        }
+    },
+
+    "runArgs": [
+    "--add-host=host.docker.internal:host-gateway"
+],
+
+    "postCreateCommand": "npm install && npx playwright install chromium"
+}
